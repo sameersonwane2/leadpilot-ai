@@ -11,6 +11,20 @@ An intermediate-level AI-powered business assistant built for the Codenixia Roun
 - **Admin dashboard:** Password-protected lead pipeline, status updates, analytics and CSV export.
 - **Deployment-ready:** Render configuration with a persistent disk.
 
+## Screenshots
+
+### 1. Business AI Assistant
+![Business AI Assistant](assets/ai-assistant.png)
+
+### 2. Contact / Lead Capture Form
+![Contact and Lead Capture Form](assets/lead-capture.png)
+
+### 3. Admin Login
+![Admin Dashboard Login](assets/admin-login.png)
+
+### 4. Admin Dashboard & Activity Log
+![Admin Dashboard](assets/admin-dashboard.png)
+
 ## Architecture
 
 ```mermaid
