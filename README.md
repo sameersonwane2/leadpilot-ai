@@ -140,17 +140,6 @@ The tests cover the lead scoring logic. Also perform the manual end-to-end check
 - Do not commit secrets or real customer data.
 - This assessment implementation is a compact demonstration, not a hardened multi-tenant production CRM. For production use, add proper user authentication, rate limiting, CSRF protections, database backups and privacy/consent controls.
 
-## Demo video (5–7 minutes)
-
-Suggested walkthrough:
-1. (0:00–0:40) Introduce the business problem and application.
-2. (0:40–1:50) Ask the AI assistant a business question and show the Gemini-generated answer.
-3. (1:50–2:50) Submit a new lead with contact information.
-4. (2:50–3:40) Explain automatic scoring, database storage and email notification.
-5. (3:40–5:00) Log into the admin dashboard, update lead status and export CSV.
-6. (5:00–6:00) Explain the architecture and technology choices.
-7. (6:00–6:30) Show the GitHub repository and live hosted URL.
-
 ## Technology stack
 
 Python · Streamlit · Google Gemini API · SQLite · SMTP · Pandas · Render
